@@ -1,9 +1,10 @@
 streamlit
 pandas
-numpy
-scikit-learn
-imbalanced-learn
-joblib
+numpy==2.5.2
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
+imbalanced-learn==0.14.2
 shap
 matplotlib
 seaborn
