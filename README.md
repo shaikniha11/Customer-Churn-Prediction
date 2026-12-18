@@ -1,5 +1,7 @@
 # Customer Churn Prediction Using Machine Learning
 
+## Live Demo: https://customer-churn-predictiongit-nnecrvsbsljwhdjtxg3appr.streamlit.app/
+
 ## Project Overview
 
 Customer Churn Prediction is a Machine Learning project designed to identify customers who are likely to discontinue a company's services. The project uses historical telecom customer data to analyze customer behavior, identify churn patterns, and predict the probability of customer churn.
