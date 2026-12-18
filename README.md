@@ -1,6 +1,6 @@
 # Customer Churn Prediction Using Machine Learning
 
-## Live Demo: https://customer-churn-predictiongit-nnecrvsbsljwhdjtxg3appr.streamlit.app/
+Live Demo: https://customer-churn-predictiongit-nnecrvsbsljwhdjtxg3appr.streamlit.app/
 
 ## Project Overview
 
